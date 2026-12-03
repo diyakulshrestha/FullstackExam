@@ -41,3 +41,6 @@ Top 6 repositories by score are marked `featured = true`.
 - `GET /u/{slug}` — Public portfolio page (3 templates: `minimal-editorial`, `bento-noir`, `terminal-craft`)
 - `GET /u/{slug}/resume.pdf` — Download 1-page PDFBox résumé
 - `GET /api/admin/overview` / `POST /api/admin/cache/evict` — Admin & Caffeine cache telemetry
+
+## Contributors
+- Shyam Saini
